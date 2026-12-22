@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Tests / tools
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated pipeline outputs (regenerate with: python -m src.cli --offline)
+outputs/*
+!outputs/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
